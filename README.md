@@ -11,7 +11,7 @@ You can safely ignore this if you do not wish to use networking or have internet
 To enable Networking and Wi-Fi go to [This Guide](https://github.com/tilas01/arch-guides-all/blob/main/Other%20Guides/Setup%20Wi-Fi%20with%20iwd%20and%20NetworkManager%20and%20systemd-resolved%20on%20Arch%20after%20Install.md) inside this repository. If you forget to follow some of these steps you WILL BE left WITHOUT internet connectivity!
 
 ## Fix for Networking and Wi-F if you ignored the above when installing.
-#### Note if reading this before installing: It is STRONGLY unrecommended to ignore the previous headings information if you wish to have networking snd Wi-Fi connectivity on your system after install.):
+#### Note if reading this before installing: It is STRONGLY unrecommended to ignore the previous headings information if you wish to have networking and Wi-Fi connectivity on your system after install.):
 ```
 Mount your system again AFTER install, also keep in mind
 if you setup your install with LUKS and/or LVM you will
