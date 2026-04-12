@@ -136,10 +136,11 @@ MulticastDNS=no
 DNSStubListener=yes
 ```
 
-#### My Config Demo
-*feel free to use copy and paste this if you are happy to use Quad9 DNS Servers*
-Note that this demo config is in a different format then the example one above. I am currently unsure which is the correct format.
-If you use this config you will be using the Quad9 DNS Servers. If you wish to use other DNS servers please modify it.
+#### My resolved.conf Configuration File
+
+> Feel free to copy and paste this config to use yourself just be aware of the following:
+
+> If you use this config you will be configuring your machine to use Quad9 DNS Servers. If you wish to use other DNS servers please modify it.
 
 ```
 [Resolve]
