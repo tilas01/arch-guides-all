@@ -124,15 +124,34 @@ Enable DNS Local Cacheing (for faster dns lookups) - "Cache=yes"
 
 ```
 [Resolve]
-DNS={Quad9 - IPv4 DNS IP - Main}#{Dot Quad9 DNS IP} {Quad9 - IPv4 DNS IP - Fallback}#{Dot Quad9 DoT}
-FallbackDNS={Quad9 - IPv4 DNS IP - Fallback} {Quad9 - IPv6 DNS IP - Fallback}
+DNS={IPv4_Main}#{DoT_Hostname} {IPv4_Secondary}#{DoT_Hostname}
+FallbackDNS={IPv4_Fallback}#{DoT_Hostname} {IPv6_Main}#{DoT_Hostname}
+Domains=~.
 DNSSEC=true
 DNSOverTLS=yes
 DNSOverHTTPS=yes
 Cache=yes
-LLMR=no
+LLMNR=no
 MulticastDNS=no
-DNSStubListner=yes
+DNSStubListener=yes
+```
+
+### My Config Demo
+*feel free to use copy and paste this if you are happy to use Quad9 DNS Servers*
+Note that this demo config is in a different format then the example one above. I am currently unsure which is the correct format.
+If you use this config you will be using the Quad9 DNS Servers. If you wish to use other DNS servers please modify it.
+
+```
+[Resolve]
+DNS=9.9.9.9#dns.quad9.net 2620:fe::fe#dns.quad9.net
+FallbackDNS=149.112.112.112#dns.quad9.net 2620:fe::9#dns.quad9.net
+Domains=~.
+DNSOverTLS=yes
+DNSSEC=allow-downgrade
+Cache=yes
+LLMNR=no
+MulticastDNS=no
+DNSStubListener=yes
 ```
 
 #### Enable and Start systemd-resolver
