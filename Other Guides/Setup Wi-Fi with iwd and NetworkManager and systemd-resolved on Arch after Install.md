@@ -71,9 +71,7 @@ Note before we start you can also do this with dnsmasq and unbound also if you d
 #### Install systemd-resolved (it should already be installed)
 
 ```
-# pacman -Sy systemd-resolved #It seems like this package may no longer exist or has a different name
-# systemctl enable systemd-resolved # Enable systemd-resolved
-# systemctl status systemd-resolved # Check systemd-resolved status is enabled and running
+# pacman -Sy systemd-resolved # This may appear as not a package
 ```
 
 #### Configure NetworkManager to use systemd-resolved
